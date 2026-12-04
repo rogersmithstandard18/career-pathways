@@ -23,6 +23,7 @@ Each job and its lesson plan share the **same file name (slug)** so they're easy
 | Senior Systems Engineer | City (public sector) | _TBD_ | [posting](jobs/senior-systems-engineer.md) | [12-week plan](lesson-plans/senior-systems-engineer.md) |
 | Traffic Signal Systems Analyst | City (Transportation Dept.) | _TBD_ | [posting](jobs/traffic-signal-systems-analyst.md) | [12-week plan](lesson-plans/traffic-signal-systems-analyst.md) |
 | IT Security Analyst | City of Surprise | Surprise, AZ | [posting](jobs/it-security-analyst-surprise.md) | [12-week plan](lesson-plans/it-security-analyst-surprise.md) |
+| Infrastructure Manager | City of Goodyear | Goodyear, AZ | [posting](jobs/infrastructure-manager-goodyear.md) | [12-week plan](lesson-plans/infrastructure-manager-goodyear.md) |
 
 ## Adding a new pathway
 
