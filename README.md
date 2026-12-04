@@ -1,1 +1,33 @@
-# career-pathways
+# Career Pathways
+
+A growing library that pairs **real job postings** with **career lesson plans** that prepare a candidate to actually win each role.
+
+The idea is simple: every job I find gets its own entry, and every job gets a matching, step-by-step lesson plan — what the employer is really hiring for, how to get past the application screen, and how to prove the skills in an interview.
+
+## How it's organized
+
+```
+career-pathways/
+├── jobs/            # One file per job posting — the role at a glance
+├── lesson-plans/    # One lesson plan per job — the full prep course
+└── templates/       # Starter templates for adding new jobs and plans
+```
+
+Each job and its lesson plan share the **same file name (slug)** so they're easy to pair up. For example, `jobs/it-systems-network-administrator-tolleson.md` pairs with `lesson-plans/it-systems-network-administrator-tolleson.md`.
+
+## Current pathways
+
+| Role | Employer | Location | Job | Lesson plan |
+|------|----------|----------|-----|-------------|
+| IT Systems Network Administrator | City of Tolleson | Tolleson, AZ | [posting](jobs/it-systems-network-administrator-tolleson.md) | [12-week plan](lesson-plans/it-systems-network-administrator-tolleson.md) |
+| Senior Systems Engineer | City (public sector) | _TBD_ | [posting](jobs/senior-systems-engineer.md) | [12-week plan](lesson-plans/senior-systems-engineer.md) |
+
+## Adding a new pathway
+
+1. Copy [`templates/job-template.md`](templates/job-template.md) into `jobs/` and rename it to a short slug (e.g. `help-desk-technician-phoenix.md`).
+2. Copy [`templates/lesson-plan-template.md`](templates/lesson-plan-template.md) into `lesson-plans/` using the **same** file name.
+3. Fill both in, then add a row to the **Current pathways** table above.
+
+## License
+
+See [LICENSE](LICENSE).
