@@ -29,6 +29,9 @@ Each job and its lesson plan share the **same file name (slug)** so they're easy
 | PCR Security Reviewer | PayPal | Scottsdale, AZ | [posting](jobs/pcr-security-reviewer-paypal.md) | [12-week plan](lesson-plans/pcr-security-reviewer-paypal.md) |
 | Staff Site Reliability Engineer (Paze) | Early Warning | Phoenix, AZ (hybrid) | [posting](jobs/staff-sre-paze-early-warning.md) | [12-week plan](lesson-plans/staff-sre-paze-early-warning.md) |
 | IAM Engineer I | Early Warning | Phoenix, AZ (hybrid) | [posting](jobs/iam-engineer-i-early-warning.md) | [12-week plan](lesson-plans/iam-engineer-i-early-warning.md) |
+| AI Product Manager ⏰ | City of Phoenix | Phoenix, AZ (hybrid) | [posting](jobs/ai-product-manager-phoenix.md) | [12-week plan](lesson-plans/ai-product-manager-phoenix.md) |
+
+⏰ = **time-sensitive deadline.** AI Product Manager (City of Phoenix) closes **Wednesday, December 9, 2026, 11:59 p.m.**
 
 ## Adding a new pathway
 
