@@ -24,6 +24,11 @@ Each job and its lesson plan share the **same file name (slug)** so they're easy
 | Traffic Signal Systems Analyst | City (Transportation Dept.) | _TBD_ | [posting](jobs/traffic-signal-systems-analyst.md) | [12-week plan](lesson-plans/traffic-signal-systems-analyst.md) |
 | IT Security Analyst | City of Surprise | Surprise, AZ | [posting](jobs/it-security-analyst-surprise.md) | [12-week plan](lesson-plans/it-security-analyst-surprise.md) |
 | Infrastructure Manager | City of Goodyear | Goodyear, AZ | [posting](jobs/infrastructure-manager-goodyear.md) | [12-week plan](lesson-plans/infrastructure-manager-goodyear.md) |
+| SCADA Specialist | City of Scottsdale | Scottsdale, AZ | [posting](jobs/scada-specialist-scottsdale.md) | [12-week plan](lesson-plans/scada-specialist-scottsdale.md) |
+| IT Project Manager | Valley Metro | Phoenix, AZ | [posting](jobs/it-project-manager-valley-metro.md) | [12-week plan](lesson-plans/it-project-manager-valley-metro.md) |
+| PCR Security Reviewer | PayPal | Scottsdale, AZ | [posting](jobs/pcr-security-reviewer-paypal.md) | [12-week plan](lesson-plans/pcr-security-reviewer-paypal.md) |
+| Staff Site Reliability Engineer (Paze) | Early Warning | Phoenix, AZ (hybrid) | [posting](jobs/staff-sre-paze-early-warning.md) | [12-week plan](lesson-plans/staff-sre-paze-early-warning.md) |
+| IAM Engineer I | Early Warning | Phoenix, AZ (hybrid) | [posting](jobs/iam-engineer-i-early-warning.md) | [12-week plan](lesson-plans/iam-engineer-i-early-warning.md) |
 
 ## Adding a new pathway
 
