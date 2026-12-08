@@ -30,6 +30,8 @@ Each job and its lesson plan share the **same file name (slug)** so they're easy
 | Staff Site Reliability Engineer (Paze) | Early Warning | Phoenix, AZ (hybrid) | [posting](jobs/staff-sre-paze-early-warning.md) | [12-week plan](lesson-plans/staff-sre-paze-early-warning.md) |
 | IAM Engineer I | Early Warning | Phoenix, AZ (hybrid) | [posting](jobs/iam-engineer-i-early-warning.md) | [12-week plan](lesson-plans/iam-engineer-i-early-warning.md) |
 | AI Product Manager ⏰ | City of Phoenix | Phoenix, AZ (hybrid) | [posting](jobs/ai-product-manager-phoenix.md) | [12-week plan](lesson-plans/ai-product-manager-phoenix.md) |
+| Data Center Technician III | Google | _On site — campus TBD_ | [posting](jobs/data-center-technician-iii-google.md) | [12-week plan](lesson-plans/data-center-technician-iii-google.md) |
+| Data Center Facilities Technician, Controls | Google | _On site — campus TBD_ | [posting](jobs/data-center-facilities-technician-controls-google.md) | [12-week plan](lesson-plans/data-center-facilities-technician-controls-google.md) |
 
 ⏰ = **time-sensitive deadline.** AI Product Manager (City of Phoenix) closes **Wednesday, December 9, 2026, 11:59 p.m.**
 
