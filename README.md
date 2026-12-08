@@ -32,8 +32,11 @@ Each job and its lesson plan share the **same file name (slug)** so they're easy
 | AI Product Manager ⏰ | City of Phoenix | Phoenix, AZ (hybrid) | [posting](jobs/ai-product-manager-phoenix.md) | [12-week plan](lesson-plans/ai-product-manager-phoenix.md) |
 | Data Center Technician III | Google | _On site — campus TBD_ | [posting](jobs/data-center-technician-iii-google.md) | [12-week plan](lesson-plans/data-center-technician-iii-google.md) |
 | Data Center Facilities Technician, Controls | Google | _On site — campus TBD_ | [posting](jobs/data-center-facilities-technician-controls-google.md) | [12-week plan](lesson-plans/data-center-facilities-technician-controls-google.md) |
+| Associate, Data Center Operations ⏰ | American Express | Phoenix, AZ | [posting](jobs/associate-data-center-operations-amex.md) | [12-week plan](lesson-plans/associate-data-center-operations-amex.md) |
 
-⏰ = **time-sensitive deadline.** AI Product Manager (City of Phoenix) closes **Wednesday, December 9, 2026, 11:59 p.m.**
+⏰ = **time-sensitive deadline.**
+- AI Product Manager (City of Phoenix) closes **Wednesday, December 9, 2026, 11:59 p.m.**
+- Associate, Data Center Operations (American Express) closes **"12/14/2026, 01:00 AM"** — treat as the evening of **Sunday, December 13, 2026**; apply by Fri Dec 12 to be safe.
 
 ## Adding a new pathway
 
