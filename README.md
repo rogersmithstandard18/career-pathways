@@ -37,6 +37,7 @@ Each job and its lesson plan share the **same file name (slug)** so they're easy
 | Delivery Analyst | Marsh Agency | Hybrid / remote | [posting](jobs/delivery-analyst-marsh.md) | [12-week plan](lesson-plans/delivery-analyst-marsh.md) |
 | Cybersecurity Engineer II (IAM) | Banner Health | Remote (approved states) | [posting](jobs/cybersecurity-engineer-ii-iam-banner-health.md) | [12-week plan](lesson-plans/cybersecurity-engineer-ii-iam-banner-health.md) |
 | Cyber Information Assurance Analyst I | Arizona Public Service (APS) | Phoenix, AZ (home-based) | [posting](jobs/cyber-information-assurance-analyst-i-aps.md) | [12-week plan](lesson-plans/cyber-information-assurance-analyst-i-aps.md) |
+| SOC Analyst I / II | ProCircular | Remote (U.S.) | [posting](jobs/soc-analyst-i-ii-procircular.md) | [12-week plan](lesson-plans/soc-analyst-i-ii-procircular.md) |
 
 ⏰ = **time-sensitive deadline.**
 - AI Product Manager (City of Phoenix) closes **Wednesday, December 9, 2026, 11:59 p.m.**
