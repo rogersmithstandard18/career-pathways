@@ -38,6 +38,7 @@ Each job and its lesson plan share the **same file name (slug)** so they're easy
 | Cybersecurity Engineer II (IAM) | Banner Health | Remote (approved states) | [posting](jobs/cybersecurity-engineer-ii-iam-banner-health.md) | [12-week plan](lesson-plans/cybersecurity-engineer-ii-iam-banner-health.md) |
 | Cyber Information Assurance Analyst I | Arizona Public Service (APS) | Phoenix, AZ (home-based) | [posting](jobs/cyber-information-assurance-analyst-i-aps.md) | [12-week plan](lesson-plans/cyber-information-assurance-analyst-i-aps.md) |
 | SOC Analyst I / II | ProCircular | Remote (U.S.) | [posting](jobs/soc-analyst-i-ii-procircular.md) | [12-week plan](lesson-plans/soc-analyst-i-ii-procircular.md) |
+| Security Analyst I (Hospital) | Richmond University Medical Center | Staten Island, NY | [posting](jobs/security-analyst-i-hospital.md) | [12-week plan](lesson-plans/security-analyst-i-hospital.md) |
 
 ⏰ = **time-sensitive deadline.**
 - AI Product Manager (City of Phoenix) closes **Wednesday, December 9, 2026, 11:59 p.m.**
