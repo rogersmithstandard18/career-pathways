@@ -44,6 +44,7 @@ Each job and its lesson plan share the **same file name (slug)** so they're easy
 | Cybersecurity Analyst (RMF / DoD) | DCS Corp | Bedford, MA | [posting](jobs/cybersecurity-analyst-rmf-dcs-corp.md) | [12-week plan](lesson-plans/cybersecurity-analyst-rmf-dcs-corp.md) |
 | Cyber Security Analyst I | Seminole Electric Cooperative | Tampa, FL | [posting](jobs/cyber-security-analyst-i-electric-cooperative.md) | [12-week plan](lesson-plans/cyber-security-analyst-i-electric-cooperative.md) |
 | SOC Analyst | Williams International | Pontiac, MI | [posting](jobs/soc-analyst-williams-international.md) | [12-week plan](lesson-plans/soc-analyst-williams-international.md) |
+| SOC Tier 2 Analyst | Everforth ECS | Portland, OR | [posting](jobs/soc-tier-2-analyst-everforth-ecs.md) | [12-week plan](lesson-plans/soc-tier-2-analyst-everforth-ecs.md) |
 
 ⏰ = **time-sensitive deadline.**
 - AI Product Manager (City of Phoenix) closes **Wednesday, December 9, 2026, 11:59 p.m.**
