@@ -42,6 +42,7 @@ Each job and its lesson plan share the **same file name (slug)** so they're easy
 | Cybersecurity Operations Analyst I | First Hawaiian Bank | Hawaii (confirm) | [posting](jobs/cybersecurity-operations-analyst-i-first-hawaiian-bank.md) | [12-week plan](lesson-plans/cybersecurity-operations-analyst-i-first-hawaiian-bank.md) |
 | SOC Analyst I (Night Shift) | Motorola Solutions | San Antonio, TX | [posting](jobs/soc-analyst-i-night-shift-motorola.md) | [12-week plan](lesson-plans/soc-analyst-i-night-shift-motorola.md) |
 | Cybersecurity Analyst (RMF / DoD) | DCS Corp | Bedford, MA | [posting](jobs/cybersecurity-analyst-rmf-dcs-corp.md) | [12-week plan](lesson-plans/cybersecurity-analyst-rmf-dcs-corp.md) |
+| Cyber Security Analyst I | Seminole Electric Cooperative | Tampa, FL | [posting](jobs/cyber-security-analyst-i-electric-cooperative.md) | [12-week plan](lesson-plans/cyber-security-analyst-i-electric-cooperative.md) |
 
 ⏰ = **time-sensitive deadline.**
 - AI Product Manager (City of Phoenix) closes **Wednesday, December 9, 2026, 11:59 p.m.**
