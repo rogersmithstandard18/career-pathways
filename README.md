@@ -41,6 +41,7 @@ Each job and its lesson plan share the **same file name (slug)** so they're easy
 | Security Analyst I (Hospital) | Richmond University Medical Center | Staten Island, NY | [posting](jobs/security-analyst-i-hospital.md) | [12-week plan](lesson-plans/security-analyst-i-hospital.md) |
 | Cybersecurity Operations Analyst I | First Hawaiian Bank | Hawaii (confirm) | [posting](jobs/cybersecurity-operations-analyst-i-first-hawaiian-bank.md) | [12-week plan](lesson-plans/cybersecurity-operations-analyst-i-first-hawaiian-bank.md) |
 | SOC Analyst I (Night Shift) | Motorola Solutions | San Antonio, TX | [posting](jobs/soc-analyst-i-night-shift-motorola.md) | [12-week plan](lesson-plans/soc-analyst-i-night-shift-motorola.md) |
+| Cybersecurity Analyst (RMF / DoD) | DCS Corp | Bedford, MA | [posting](jobs/cybersecurity-analyst-rmf-dcs-corp.md) | [12-week plan](lesson-plans/cybersecurity-analyst-rmf-dcs-corp.md) |
 
 ⏰ = **time-sensitive deadline.**
 - AI Product Manager (City of Phoenix) closes **Wednesday, December 9, 2026, 11:59 p.m.**
